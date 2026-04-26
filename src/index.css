@@ -1,0 +1,25 @@
+@import "tailwindcss";
+/* Optional: app-level defaults */
+:root {
+  color-scheme: light dark;
+}
+
+html,
+body,
+#root {
+  color: #000;
+  height: 100%;
+}
+button{
+  cursor: pointer;
+}
+
+select,
+input{
+  height: 39px;
+}
+
+.craete-purchase select,
+.craete-purchase input{
+  height: auto !important;
+}
